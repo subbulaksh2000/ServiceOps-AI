@@ -221,3 +221,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local virtual environments
+.venv/
+.venv-*/
+
+# ServiceOps AI security configuration
+.env
+.env.*
+!.env.example
+.venv/
+.venv-*/
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+credentials/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+node_modules/
+dist/
+logs/
+*.log
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+
+# Local VS Code settings
+.vscode/
